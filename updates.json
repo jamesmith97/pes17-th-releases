@@ -1,6 +1,6 @@
 {
-  "latest_build": 166,
+  "latest_build": 168,
   "version": "1.3.1",
-  "notes": "ปุ่มลอย ⚽, ตัวเช็คอัพเดท, เครดิต JPCPhone, แก้ 1080p เด้งออก/เฟรมตก, สถานะแบตใน HUD, โหมดต่อจอ HDMI TV",
-  "url": "https://github.com/jamesmith97/pes17-th-releases/releases/download/ios-build-166/PES2017v1.3.1.ipa"
+  "notes": "หน้าเกี่ยวกับใหม่ (แบ่งหมวด + เลข build), ตัวเช็คอัพเดทอ่านจาก repo สาธารณะ, ปุ่มลอย ⚽, เครดิต JPCPhone, แก้ 1080p เด้งออก/เฟรมตก, สถานะแบตใน HUD, โหมดต่อจอ HDMI TV",
+  "url": "https://github.com/jamesmith97/pes17-th-releases/releases/download/ios-build-168/PES2017v1.3.1.ipa"
 }
