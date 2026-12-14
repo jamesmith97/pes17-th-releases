@@ -1,6 +1,6 @@
 {
-  "latest_build": 168,
+  "latest_build": 217,
   "version": "1.3.1",
-  "notes": "หน้าเกี่ยวกับใหม่ (แบ่งหมวด + เลข build), ตัวเช็คอัพเดทอ่านจาก repo สาธารณะ, ปุ่มลอย ⚽, เครดิต JPCPhone, แก้ 1080p เด้งออก/เฟรมตก, สถานะแบตใน HUD, โหมดต่อจอ HDMI TV",
-  "url": "https://github.com/jamesmith97/pes17-th-releases/releases/download/ios-build-168/PES2017v1.3.1.ipa"
+  "notes": "ปรับปรุงหน้า Launcher และเมนูภาษาไทย, ระบบดาวน์โหลดและติดตั้งแพทช์/โลโก้ทีม, ดาวน์โหลดและติดตั้ง Option File EDIT00000000, Virtual Controller สีปุ่ม Xbox, ปรับหน้าต่างแพทช์และเซฟให้เปลี่ยนหน้าไม่กระพริบ และปรับปรุงระบบเสียง iOS",
+  "url": "https://github.com/jamesmith97/pes17-th-releases/releases/download/ios-build-217/PES2017v1.3.1.ipa"
 }
